@@ -1,0 +1,100 @@
+@use 'bootstrap/scss/bootstrap'; /* импорт стилей bootstrap */
+
+/* Основной контейнер приложения */
+#root {
+  max-width: 1280px; /* ограничение ширины */
+  margin: 0 auto; /* центрирование по горизонтали */
+  padding: 2rem; /* внутренние отступы */
+  text-align: center; /* центрирование содержимого */
+}
+
+/* Лого приложения */
+.logo {
+  height: 6em;
+  /*высоталоготипа*/
+  padding: 1.5em;
+  will-change: filter;
+
+  /* плавное изменение фильтра */
+  -webkit-transition: filter 300ms;
+  -moz-transition: filter 300ms;
+  -ms-transition: filter 300ms;
+  -o-transition: filter 300ms;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  -webkit-filter: drop-shadow(0 0 2em #61dafbaa);
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/*Общий стиль карточек*/
+.card {
+  /*внутренние отступы*/
+  padding: 2em;
+
+  /*выравнивание по центру*/
+  text-align: center;
+  /*наследовать цвет текста*/
+  color: inherit;
+  /*фиксированная ширина*/
+  width: 18rem;
+  /*убрать подчеркивание*/
+  text-decoration: none;
+
+  /*рамка*/
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+
+  /* Плавная смена цвета текста и рамки */
+  -webkit-transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+  -moz-transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+  -ms-transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+  -o-transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+/* Стили для карточки при наведении, фокусе, клике */
+.card:hover,
+.card:focus,
+.card:active {
+  color: #0070f3; /* синий текст */
+  border-color: #0070f3; /* синяя рамка */
+}
+
+/* Анимация вращения лого */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Запуск анимации вращения логотипа для 2-й ссылки */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.read-the-docs {
+  color: #888; /* приглушённый цвет для вспомогательного текста */
+}
+
+/* Тело карточки, выравнивание по левому краю */
+.card-body {
+  text-align: start;
+}

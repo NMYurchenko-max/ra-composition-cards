@@ -1,0 +1,71 @@
+:root {
+  /* Базовое семейство шрифтов, список запасных */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  /* Высота строки */
+  line-height: 1.5;
+  /* Вес шрифта по умолчанию */
+  font-weight: 400;
+
+  /* Автоматически менять цветовую схему (light/dark) */
+  color-scheme: light dark;
+  /* Цвет текста в темной схеме */
+  color: rgba(255, 255, 255, 0.87);
+  /* Цвет фона в темной схеме */
+  background-color: #242424;
+
+  /* Отключение автогенерации жирных и курсивных стилей шрифта */
+  font-synthesis: none;
+  /* Оптимизация рендеринга текста для лучшей читаемости */
+  text-rendering: optimizeLegibility;
+  /* Сглаживание шрифтов под WebKit */
+  -webkit-font-smoothing: antialiased;
+  /* Сглаживание шрифтов для macOS */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  /* Flex-контейнер для центрирования содержимого */
+  display: flex;
+  place-items: center; /* вертикальное и горизонтальное центрирование */
+  min-width: 320px;
+  min-height: 100vh; /* всегда занимает всю высоту экрана */
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1; /* компактная высота строки */
+}
+
+button {
+  border-radius: 8px;                 /* скругление углов */
+  border: 1px solid transparent;       /* прозрачная граница */
+  padding: 0.6em 1.2em;                /* внутренние отступы */
+  font-size: 1em;                      /* размер шрифта */
+  font-weight: 500;                    /* средний вес */
+  font-family: inherit;
+  background-color: #1a1a1a;           /* фон */
+  cursor: pointer;
+  transition: border-color 0.25s;      /* плавная смена цвета границы */
+}
+button:hover {
+  border-color: #646cff;               /* цвет бордера при наведении */
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+  /* заметная обводка для клавиатурной навигации */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff; /* новый цвет ссылок при наведении в светлой теме */
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
